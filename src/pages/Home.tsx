@@ -6,7 +6,7 @@ export function Home() {
 
   return (
     <>
-      <section className="hero" aria-labelledby="hero-name">
+      <section id="home" className="hero" aria-labelledby="hero-name">
         <div className="hero__copy">
           <p className="hero__eyebrow">{site.fullName}</p>
           <h1 id="hero-name" className="hero__name">
